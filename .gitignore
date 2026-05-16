@@ -1,0 +1,6 @@
+utenti.json
+catalogo.json
+attesa.json
+__pycache__/
+*.pyc
+*.json
